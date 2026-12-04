@@ -63,23 +63,23 @@ public class ProfilesEntry extends ContainerObjectSelectionList.Entry<ProfilesEn
     }
 
     @Override
-    public void extractContent(GuiGraphicsExtractor guiGraphics, int mouseX, int mouseY, boolean bl, float tickDelta) {
+    public void extractContent(GuiGraphicsExtractor guiGraphics, boolean hovered) {
         int posX = this.profilesList.scrollBarX() - this.removebutton.getWidth() - 30;
         int posY = this.getContentY() - 2;
 
         this.removebutton.setPosition(posX, posY);
-        this.removebutton.extractRenderState(guiGraphics, mouseX, mouseY, tickDelta);
+        this.removebutton.extractRenderState(guiGraphics);
 
         this.editButton.setPosition(posX - this.editButton.getWidth(), posY);
-        this.editButton.extractRenderState(guiGraphics, mouseX, mouseY, tickDelta);
+        this.editButton.extractRenderState(guiGraphics);
 
         this.loadButton.setPosition(posX - this.loadButton.getWidth() * 2, posY);
-        this.loadButton.extractRenderState(guiGraphics, mouseX, mouseY, tickDelta);
+        this.loadButton.extractRenderState(guiGraphics);
 
         guiGraphics.text(minecraft.font, this.name, this.getContentX(), this.getContentYMiddle() - 4, -1);
     }
 
-    private ImmutableList getButtons() {
+    private ImmutableList<Button> getButtons() {
         return ImmutableList.of(this.editButton, this.loadButton, this.removebutton);
     }
 
