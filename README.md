@@ -1,14 +1,31 @@
 ## Debug Screen Option Profiles
 
-The "Debug Screen Option Profiles" mod simplifies working with the debug screen. It allows you to save settings and quickly switch between them using profiles. Now you don't need to copy files manually.
+Save different layouts for the F3 debug screen and switch between them without copying files. Each profile remembers which information to show.
 
 ![preview](https://cdn.modrinth.com/data/cached_images/593daaa0ab9c3fbbc6a0c42df960fcddb627a065_0.webp)
 
 ## Usage
 
-To open the profiles menu, press the debug screen hotkey (default: ```F3 + F6```) and select ```Presets``` Here you can create, edit, apply, and delete profiles. Once applied, a profile becomes active by default, and all changes in the main menu will be saved to it.
+Open the debug screen options (**F3 + F6** by default), then click **Presets**.
 
-## Additional
+- Click **Add profile** to create a new profile.
+- Click the pencil to edit a profile. You can rename it at the top of the screen and choose what to display. Click **Done** to save.
+- Click the check mark to apply a profile or the cross to delete it.
 
-* Profiles are stored in the ```config/debug-option-profiles folder```.
-* When renaming a profile, there are restrictions on existing names and unsupported characters.
+Opening a profile for editing also makes it active. Changes you make in the regular debug screen options are saved to the active profile.
+
+## Profile names and files
+
+If a name is already in use or contains an unsupported character, it turns red and **Done** is disabled until you change it.
+
+Profiles are stored as JSON files in `config/debug-option-profiles`.
+
+<!-- BEGIN: support -->
+
+## Support
+
+If you enjoy my projects, consider supporting their development!
+
+[![Support me on Ko-fi](https://i.postimg.cc/SQ5ZLKg5/support-me-on-kofi-beige.png)](https://ko-fi.com/X8X71FI3YO)
+
+<!-- END: support -->
